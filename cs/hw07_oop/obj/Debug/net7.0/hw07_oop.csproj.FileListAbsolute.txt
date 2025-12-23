@@ -1,0 +1,15 @@
+D:\OOP\Homework\HW07\HW07_653120100123\cs\hw07_oop\obj\Debug\net7.0\hw07_oop.csproj.AssemblyReference.cache
+D:\OOP\Homework\HW07\HW07_653120100123\cs\hw07_oop\obj\Debug\net7.0\hw07_oop.GeneratedMSBuildEditorConfig.editorconfig
+D:\OOP\Homework\HW07\HW07_653120100123\cs\hw07_oop\obj\Debug\net7.0\hw07_oop.AssemblyInfoInputs.cache
+D:\OOP\Homework\HW07\HW07_653120100123\cs\hw07_oop\obj\Debug\net7.0\hw07_oop.AssemblyInfo.cs
+D:\OOP\Homework\HW07\HW07_653120100123\cs\hw07_oop\obj\Debug\net7.0\hw07_oop.csproj.CoreCompileInputs.cache
+D:\OOP\Homework\HW07\HW07_653120100123\cs\hw07_oop\bin\Debug\net7.0\hw07_oop.exe
+D:\OOP\Homework\HW07\HW07_653120100123\cs\hw07_oop\bin\Debug\net7.0\hw07_oop.deps.json
+D:\OOP\Homework\HW07\HW07_653120100123\cs\hw07_oop\bin\Debug\net7.0\hw07_oop.runtimeconfig.json
+D:\OOP\Homework\HW07\HW07_653120100123\cs\hw07_oop\bin\Debug\net7.0\hw07_oop.dll
+D:\OOP\Homework\HW07\HW07_653120100123\cs\hw07_oop\bin\Debug\net7.0\hw07_oop.pdb
+D:\OOP\Homework\HW07\HW07_653120100123\cs\hw07_oop\obj\Debug\net7.0\hw07_oop.dll
+D:\OOP\Homework\HW07\HW07_653120100123\cs\hw07_oop\obj\Debug\net7.0\refint\hw07_oop.dll
+D:\OOP\Homework\HW07\HW07_653120100123\cs\hw07_oop\obj\Debug\net7.0\hw07_oop.pdb
+D:\OOP\Homework\HW07\HW07_653120100123\cs\hw07_oop\obj\Debug\net7.0\hw07_oop.genruntimeconfig.cache
+D:\OOP\Homework\HW07\HW07_653120100123\cs\hw07_oop\obj\Debug\net7.0\ref\hw07_oop.dll
